@@ -1,0 +1,27 @@
+{
+  "default": {
+    "client_id": {
+      "fields": ["client_id", "clientId", "client", "id"],
+      "required": true,
+      "type": "string"
+    },
+    "metric": {
+      "fields": ["metric", "type", "event_type", "name"],
+      "required": true,
+      "type": "string"
+    },
+    "amount": {
+      "fields": ["amount", "value", "count", "quantity"],
+      "required": true,
+      "type": "number",
+      "transform": "parseFloat"
+    },
+    "timestamp": {
+      "fields": ["timestamp", "time", "date", "created_at", "createdAt"],
+      "required": true,
+      "type": "string",
+      "transform": "iso8601"
+    }
+  }
+}
+
